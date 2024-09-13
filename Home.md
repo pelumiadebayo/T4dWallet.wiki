@@ -11,6 +11,8 @@ Welcome to the T4dWallet System Project! This is a decentralized wallet manageme
 - [How to Document Changes](how-to-document-changes)
 - [Issue and Bug Reporting Guidelines](issue-and-bug-reporting-guidelines)
 - [Suggesting Features](suggesting-features)
+- [Project Management](project-management)
+
 
 ---
 

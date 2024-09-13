@@ -1,4 +1,16 @@
-Any changes or new features should be accompanied by appropriate documentation updates. The documentation guideline is as follows;
+All changes or new features should be accompanied by appropriate documentation updates. This helps maintainers and contributors understand the evolution of the project and keeps the documentation aligned with the code.
+
+## When to Update Documentation
+
+1. **New Features**: If you add a new feature, update the relevant sections (e.g., architecture, installation steps, API docs).
+2. **Bug Fixes**: Document the nature of the bug, how it was fixed, and any impact on users.
+3. **Code Refactoring**: If you refactor code, ensure that the architectural or usage guides reflect these changes.
+
+Update the `README.md` and relevant Wiki pages whenever making significant contributions.
+
+---
+
+#### The documentation guideline is as follows;
 
 - docs/features.md - Explains newly added features.
 - docs/api.md - Detailed API documentation.

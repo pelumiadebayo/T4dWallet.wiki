@@ -11,12 +11,16 @@ If you encounter any bugs or issues, please refer to our [Issue and Bug Reportin
    ```bash
    git checkout -b feature/new-feature
    ```
-3. **Write Clean Code**: Ensure your code follows the project’s coding standards and is well-documented.
-4. **Run Tests**: Run the test suite to ensure your changes don’t break the code.
+3. **Write Clean Code**: Ensure your code follows the project’s coding standards, has appropriate unit testing, and is well-documented.
+4. **Commit your changes**: There can only be one commit per pull request. Use 'git ammend' to make changes to your previous commits if need be:
+   ```bash
+   git commit -m "Add feature: your feature name"
+   ```
+5. **Run Tests**: Run the test suite to ensure your changes don’t break the code.
    ```bash
    npm test
    ```
-5. **Submit a Pull Request**: Once your code is ready, Open a pull request from your fork to the `main` branch of the original repository. Use this format/example below:
+6. **Submit a Pull Request**: Once your code is ready, Open a pull request from your fork to the `main` branch of the original repository. Use this format/example below:
  ```markdown
   ### What has Changed?
   A new checkbox in login page...

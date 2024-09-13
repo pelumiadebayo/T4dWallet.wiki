@@ -34,8 +34,6 @@ git clone https://github.com/your-username/wallet-system.git
 cd wallet-system
 ```
 
-### Running the Backend
-
 1. Navigate to the backend folder:
 ```bash
 cd backend
@@ -46,7 +44,14 @@ cd backend
 npm install
 ```
 
-3. Start the backend server:
+3. Environment Setup:
+Create a `.env` file in the root of the project and set the following environment variables:
+```env
+DATABASE_URL=mongodb://localhost:27017/T4dWallet
+JWT_SECRET=your_secret_key
+```
+
+4. Start the backend server:
 ```bash
 npm start
 ```

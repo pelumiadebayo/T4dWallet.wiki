@@ -1,9 +1,4 @@
 
----
-
-### Architecture Overview
-
-```markdown
 # Architecture Overview
 
 The T4dWallet System Project follows a microservices architecture to ensure scalability and separation of concerns. Here’s a high-level overview of the architecture:

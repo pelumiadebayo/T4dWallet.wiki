@@ -23,3 +23,5 @@ Update the `README.md` and relevant Wiki pages whenever making significant contr
         - Changes: Added new field to support dollar currency in 'multiple currencies' feature. [See docs/features.md](./docs/features.md) [Your Name]
         OR
         - Bug Fixes: Fix the dollar sign bug for the 'multiple currencies' feature. [See docs/features.md](./docs/api.md) [Your Name]
+
+To help you write a proper Markdown(.md) format/syntax, use [readme.so](https://readme.so/)

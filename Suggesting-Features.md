@@ -2,20 +2,15 @@ We welcome feature suggestions! Here’s how to request new features for the Wal
 
 ### When Suggesting Features;
 
-1. **Check for Existing Requests**:
-   - Search the issue tracker to see if the feature request already exists. If it does, you can add to the discussion.
+1. **Check for Existing Requests**: Search the issue tracker to see if the feature request already exists. If it does, you can add to the discussion.
 
-2. **Provide Clear Motivation**:
-   - Explain **why** you think the feature is valuable. How will it improve the project? Will it solve a particular problem for users?
+2. **Provide Clear Motivation**: Explain **why** you think the feature is valuable. How will it improve the project? Will it solve a particular problem for users?
 
-3. **Describe the Feature**:
-   - Provide a clear and concise description of the feature, including any technical details or visual mockups if applicable.
+3. **Describe the Feature**: Provide a clear and concise description of the feature, including any technical details or visual mockups if applicable.
 
-4. **List Alternatives**:
-   - If there are existing solutions or workarounds, mention those and explain why your proposed feature is better or necessary.
+4. **List Alternatives**: If there are existing solutions or workarounds, mention those and explain why your proposed feature is better or necessary.
 
-5. **Consider Implementation**:
-   - If you have thoughts on how the feature could be implemented, share them. If you're able, offer to implement it yourself.
+5. **Consider Implementation**: If you have thoughts on how the feature could be implemented, share them. If you're able, offer to implement it yourself.
 
 ### Example Feature Request Template:
 

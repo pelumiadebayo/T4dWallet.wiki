@@ -32,10 +32,10 @@ If you encounter any bugs or issues, please refer to our [Issue and Bug Reportin
 ```
 
 ### Coding Standards
--Use meaningful commit messages. Ensure functions, classes, or modules are documented inline (using comments or documentation blocks). Also mention the feature the changes is for
--Follow the project's code style, such as spacing, indentation, and variable naming conventions. We use **ESLint** for linting and **Prettier** for formatting
--Ensure that new features or changes are well tested. All new features and bug fixes must include tests. We use **Jest** for unit tests. 
--Ensure that new features or changes are well-documented in both the code and project documentation.
+- Use meaningful commit messages. Ensure functions, classes, or modules are documented inline (using comments or documentation blocks). Also mention the feature the changes is for
+- Follow the project's code style, such as spacing, indentation, and variable naming conventions. We use **ESLint** for linting and **Prettier** for formatting
+- Ensure that new features or changes are well tested. All new features and bug fixes must include tests. We use **Jest** for unit tests. 
+- Ensure that new features or changes are well-documented in both the code and project documentation.
 
 ### Documentation Guideline
 Any changes or new features should be accompanied by appropriate documentation updates. The documentation guideline is as follows;

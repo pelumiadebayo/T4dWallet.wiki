@@ -1,5 +1,3 @@
-# Getting Started Guide
-
 Welcome to the T4dWallet System Project! This guide will help you set up the project, both the frontend and backend, and get started with development.
 
 ## Prerequisites

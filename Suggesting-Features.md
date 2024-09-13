@@ -1,4 +1,4 @@
-We welcome feature suggestions! Here’s how to request new features for the Wallet System Project.
+We welcome feature suggestions! Here’s how to request new features for the Wallet System Project.  Use the [Issue Tracker](https://github.com/T4dWallet/issues) to make feature Suggestion.
 
 ### When Suggesting Features;
 
